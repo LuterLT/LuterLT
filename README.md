@@ -25,7 +25,7 @@ Workflow que filtra e classifica e-mails de vagas do LinkedIn com IA e centraliz
 **Chatbot para Restaurantes no Telegram** · `n8n` `Telegram Bot API` `Mercado Pago API` `Docker Compose` `Webhooks`
 Projeto em equipe de 5 pessoas. Pedidos, pagamento via PIX com confirmação automática por webhook, reserva de mesas com disponibilidade em tempo real e painel administrativo no próprio Telegram.
 
-**[Dashboard de Incidentes de Cibersegurança](https://github.com/LuterLT/Dashboard_Cybersecurit)** · `Python` `Pandas` `Streamlit` `Plotly` · [demo online](https://dashboardcybersecurity-4fbc6gbkd7anmycct6nare.streamlit.app/)
+**[Dashboard de Incidentes de Cibersegurança](https://github.com/LuterLT/Dashboard_Cybersecurity)** · `Python` `Pandas` `Streamlit` `Plotly` · [demo online](https://dashboardcybersecurity-4fbc6gbkd7anmycct6nare.streamlit.app/)
 Dashboard interativo com KPIs executivos e filtros por ano, país, setor, ameaça e vetor, sobre dataset sintético do Kaggle (2015–2024).
 
 **Sistema de Gerenciamento de Academia (Bioritmo)** · `Python` `MySQL`
