@@ -22,13 +22,13 @@ Estudante de ADS na Fatec Ipiranga · São Paulo, SP
 **[Automação de Triagem de Vagas](https://github.com/LuterLT/GerenciadorEmailsVagas)** · `n8n` `Gemini` `Groq` `Gmail API` `Google Sheets` `Docker`
 Workflow que filtra e classifica e-mails de vagas do LinkedIn com IA e centraliza vaga, empresa e link numa planilha. Processa cerca de 20 vagas por semana e eliminou a triagem manual de uns 5 e-mails por dia.
 
-**Chatbot para Restaurantes no Telegram** · `n8n` `Telegram Bot API` `Mercado Pago API` `Docker Compose` `Webhooks`
+**[Chatbot para Restaurantes no Telegram](https://github.com/LuterLT/ChatBotRestaurante)** · `n8n` `Telegram Bot API` `Mercado Pago API` `Docker Compose` `Webhooks`
 Projeto em equipe de 5 pessoas. Pedidos, pagamento via PIX com confirmação automática por webhook, reserva de mesas com disponibilidade em tempo real e painel administrativo no próprio Telegram.
 
 **[Dashboard de Incidentes de Cibersegurança](https://github.com/LuterLT/Dashboard_Cybersecurity)** · `Python` `Pandas` `Streamlit` `Plotly` · [demo online](https://dashboardcybersecurity-4fbc6gbkd7anmycct6nare.streamlit.app/)
 Dashboard interativo com KPIs executivos e filtros por ano, país, setor, ameaça e vetor, sobre dataset sintético do Kaggle (2015–2024).
 
-**Sistema de Gerenciamento de Academia (Bioritmo)** · `Python` `MySQL`
+**[Sistema de Gerenciamento de Academia (Bioritmo)](https://github.com/LuterLT/Bioritmo-SoulPorto)** · `Python` `MySQL`
 Feito em equipe de 5 no bootcamp de 160h da Porto + SoulCode Academy: cadastro de alunos, check-ins, vendas e relatórios exportáveis com consultas SQL.
 
 ---
